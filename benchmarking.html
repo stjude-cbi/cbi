@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A demonstration website for a computational bioimage analysis group.">
+  <title>Bioimage Benchmarking | CBI</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="benchmark.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="CBI home"><span class="brand-mark">CBI</span><span class="brand-name">Bioimage Analysis</span></a>
+      <nav aria-label="Main navigation">
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="team.html">Team</a>
+        <a href="resources.html">Resources</a>
+        <a href="benchmarking.html" aria-current="page">Benchmarking</a>
+        <a href="opportunities.html">Opportunities</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="section bench-wrap">
+      <p class="eyebrow">Benchmarking</p>
+      <h1>Bioimage benchmarking</h1>
+      <p>We tested general-purpose AI models on microscopy images, asking them to produce segmentations and other overlays for structures across EM, brightfield, and fluorescence data. Compare Nano Banana, Fable, and Astra side by side below.</p>
+      <div class="bench">
+        <div id="tabs" role="tablist"></div>
+        <div id="compare">
+          <span class="lbl">Models</span>
+          <span id="cmpboxes" style="display:contents"></span>
+        </div>
+        <div id="layout"></div>
+        <p class="bench-foot">Drag on an image (or focus it and use ← → keys, Shift for larger steps) to swipe between its two layers. Layer choices are linked across columns when the same layer exists. Tick models under "Models" to show them as columns, and use the tabs at the top to filter images by modality (EM, BF, FM); rows line up by image and their sliders move together.</p>
+      </div>
+    </section>
+  </main>
+  <footer><div class="container footer-inner"><div><strong>CBI | Bioimage Analysis</strong><p>Website prototype · content and branding pending review.</p></div><a href="#main">Back to top ↑</a></div></footer>
+  <script src="benchmark-data.js"></script>
+  <script src="benchmark.js"></script>
+</body>
+</html>

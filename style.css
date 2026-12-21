@@ -150,3 +150,14 @@ nav a[aria-current="page"]::after { opacity: 1; }
 .ba-range:focus-visible + * , .ba-slider:focus-within { outline: 2px solid var(--accent); outline-offset: 2px; }
 .ba-tag { position: absolute; top: 12px; padding: 4px 10px; font: 600 12px/1.2 sans-serif; color: #fff; background: #000a; border-radius: 12px; pointer-events: none; }
 .ba-tag-l { left: 12px; } .ba-tag-r { right: 12px; }
+
+/* ---------- Job posting ---------- */
+.job { max-width: 860px; }
+.job h3 { margin-top: 32px; }
+.job ul { padding-left: 22px; }
+.job li { margin-bottom: 8px; }
+.job-meta { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 20px; }
+.job-meta .chip { font-size: 13px; padding: 3px 12px; border: 1px solid var(--border); border-radius: 99px; color: var(--muted); }
+.job-jump { padding-bottom: 0; max-width: 860px; }
+.job-jump ul { margin: 0; padding-left: 22px; }
+.job + .job { border-top: 1px solid var(--border); }
