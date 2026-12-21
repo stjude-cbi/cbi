@@ -31,10 +31,32 @@
     </section>
     <section class="section container">
       <div class="cards">
-          <article class="card"><h3>Software</h3><p>Link to public GitHub repositories and available tools.</p></article>
-          <article class="card"><h3>Tutorials</h3><p>Share documentation, example notebooks, and analysis protocols.</p></article>
-          <article class="card"><h3>Publications</h3><p>List approved publications and associated public resources.</p></article>
-        </div>
+        <a class="card link-card" href="#software"><span class="tag">Open source</span><h3>Software</h3><p>Public GitHub repositories and available tools.</p><span class="go">Browse software →</span></a>
+        <a class="card link-card" href="#publications"><span class="tag">Research</span><h3>Publications</h3><p>Approved publications and associated public resources.</p><span class="go">See publications →</span></a>
+      </div>
+    </section>
+    <section class="section container" id="software" aria-labelledby="software-title">
+      <p class="eyebrow">Open source</p>
+      <h2 id="software-title">Software</h2>
+      <p class="section-copy">Public repositories from our <a href="https://github.com/stjude-cbi" target="_blank" rel="noopener">stjude-cbi GitHub organization</a>.</p>
+      <div class="cards">
+        <a class="card link-card" href="https://github.com/stjude-cbi/punctatools_v2" target="_blank" rel="noopener"><span class="tag">Python</span><h3>PunctaTools v2</h3><p>A Python toolkit for fluorescence microscopy that bundles ROI segmentation, puncta segmentation, and downstream quantification into a single, reproducible package.</p><span class="go">View on GitHub →</span></a>
+        <a class="card link-card" href="https://github.com/stjude-cbi/mito-analysis" target="_blank" rel="noopener"><span class="tag">Jupyter Notebook</span><h3>Mito-Analysis</h3><p>A pipeline for automated segmentation, skeletonization, and quantitative feature extraction of mitochondria from wild-type and knockout samples.</p><span class="go">View on GitHub →</span></a>
+        <a class="card link-card" href="https://github.com/stjude-cbi/radial-intensity-analysis" target="_blank" rel="noopener"><span class="tag">Python</span><h3>Radial intensity analysis</h3><p>A Snakemake workflow for performing radial intensity analysis of signals in the nucleolus.</p><span class="go">View on GitHub →</span></a>
+        <a class="card link-card" href="https://github.com/stjude-cbi/cryoinspect-metrics" target="_blank" rel="noopener"><span class="tag">Jupyter Notebook</span><h3>CryoInspect metrics</h3><p>Calculates quality metrics for cryo-EM data.</p><span class="go">View on GitHub →</span></a>
+        <a class="card link-card" href="https://github.com/stjude-cbi/render" target="_blank" rel="noopener"><span class="tag">Fork</span><h3>Render</h3><p>Render transformed image tiles.</p><span class="go">View on GitHub →</span></a>
+      </div>
+    </section>
+    <section class="section container" id="publications" aria-labelledby="publications-title">
+      <p class="eyebrow">Research</p>
+      <h2 id="publications-title">Publications</h2>
+      <p class="section-copy">Recent publications from CBI team members.</p>
+      <div class="cards">
+        <a class="card link-card" href="https://doi.org/10.1126/sciadv.aeh6502" target="_blank" rel="noopener"><img class="pub-fig" src="images/publications/hmic60-micos.png" alt="Figure from the hMIC60 MICOS paper" loading="lazy"><span class="tag">2026 · Journal article</span><h3>Differential requirements of predicted hMIC60 domains for MICOS assembly and mitochondrial function</h3><p>Science Advances</p><p class="pub-authors">CBI authors: Krishnan Venkataraman, Ali Khalighifar</p><span class="go">Read the paper →</span></a>
+        <a class="card link-card" href="https://doi.org/10.64898/2026.09.16.751696" target="_blank" rel="noopener"><img class="pub-fig" src="images/publications/pfib-cryo-volume.png" alt="Figure from the pFIB cryogenic 3D volume imaging paper" loading="lazy"><span class="tag">2026 · Preprint</span><h3>Shaping cryogenic 3D volume imaging by pFIB ion species and milling voltage</h3><p>bioRxiv</p><p class="pub-authors">CBI authors: Krishnan Venkataraman, Ali Khalighifar</p><span class="go">Read the paper →</span></a>
+        <a class="card link-card" href="https://doi.org/10.1182/bloodadvances.2025016793" target="_blank" rel="noopener"><img class="pub-fig" src="images/publications/hemoglobin-sc-mouse.png" alt="Figure from the hemoglobin SC mouse model paper" loading="lazy"><span class="tag">2025 · Journal article</span><h3>A mouse model for hemoglobin SC disease recapitulates characteristic human pathologies</h3><p>Blood Advances</p><p class="pub-authors">CBI authors: Jaison John, Ali Khalighifar, Krishnan Venkataraman</p><span class="go">Read the paper →</span></a>
+        <a class="card link-card" href="https://doi.org/10.1109/isbi60581.2025.10980767" target="_blank" rel="noopener"><img class="pub-fig" src="images/publications/z-upscaling.png" alt="Figure from the Z-UPSCALING paper" loading="lazy"><span class="tag">2025 · Conference paper</span><h3>Z-UPSCALING: Optical Flow Guided Frame Interpolation for Isotropic Reconstruction of 3D EM Volumes</h3><p>IEEE International Symposium on Biomedical Imaging (ISBI)</p><p class="pub-authors">CBI authors: Ali Khalighifar, Jaison John, Krishnan Venkataraman</p><span class="go">Read the paper →</span></a>
+      </div>
     </section>
   </main>
   <footer><div class="container footer-inner"><div><strong>CBI | Bioimage Analysis</strong><p>Website prototype · content and branding pending review.</p></div><a href="#main">Back to top ↑</a></div></footer>

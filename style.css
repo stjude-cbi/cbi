@@ -161,3 +161,9 @@ nav a[aria-current="page"]::after { opacity: 1; }
 .job-jump { padding-bottom: 0; max-width: 860px; }
 .job-jump ul { margin: 0; padding-left: 22px; }
 .job + .job { border-top: 1px solid var(--border); }
+
+/* ---------- Team headshots ---------- */
+.headshot { display: block; width: 160px; height: 160px; border-radius: 50%; object-fit: cover; margin: 0 auto 18px; background: var(--light); border: 1px solid var(--border); }
+.person .social { margin: 8px 0 0; font-size: 14px; font-weight: 600; }
+.link-card .pub-authors { font-size: .9rem; color: var(--muted); }
+.pub-fig { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: contain; background: #fff; border: 1px solid var(--border); border-radius: 8px; margin-bottom: 16px; padding: 6px; }
