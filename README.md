@@ -1,6 +1,6 @@
 # CBI website starter
 
-A small, static website prototype using HTML and CSS. No dependencies, JavaScript, build step, or external services are required. The navigation links scroll to sections of one page.
+A small, static website prototype using HTML and CSS. No dependencies, JavaScript, build step, or external services are required. The site has six pages (`index.html`, `about.html`, `projects.html`, `team.html`, `resources.html`, `opportunities.html`) that share one `style.css`. The header and footer are repeated in each file, so update them in all six when you change navigation.
 
 ## Preview locally
 
@@ -9,7 +9,7 @@ Keep `index.html` and `style.css` together in the same folder. Double-click `ind
 ## Publish on GitHub Pages
 
 1. Open your dedicated website repository on GitHub.
-2. Upload `index.html`, `style.css`, and optionally this README to the repository root (not inside an extra folder). Commit to `main`, or submit a pull request if the branch is protected.
+2. Upload all `.html` files, `style.css`, and optionally this README to the repository root (not inside an extra folder). Commit to `main`, or submit a pull request if the branch is protected.
 3. Go to repository **Settings → Pages**.
 4. Under **Build and deployment**, choose **Deploy from a branch**. Select `main` (or your actual default branch) and `/(root)`, then click **Save**.
 5. Check the **Actions** tab for deployment status. When deployment succeeds, the Pages settings display the site's URL.
@@ -18,7 +18,7 @@ Publishing requires appropriate repository permissions and organization/enterpri
 
 ## Edit the website
 
-- `index.html`: text, navigation, section structure, sample cards and inline illustrative SVG.
+- `index.html`: home page with the hero and inline illustrative SVG. Other pages hold their own sections and cards.
 - `style.css`: colors (see `:root`), fonts, spacing, responsive layout.
 - For real photos, add an `images/` folder and use relative paths such as `images/team.jpg` with descriptive alternative text.
 

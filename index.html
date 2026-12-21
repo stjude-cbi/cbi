@@ -11,13 +11,13 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="./" aria-label="CBI home"><span class="brand-mark">CBI</span><span class="brand-name">Bioimage Analysis</span></a>
+      <a class="brand" href="index.html" aria-label="CBI home"><span class="brand-mark">CBI</span><span class="brand-name">Bioimage Analysis</span></a>
       <nav aria-label="Main navigation">
-        <a href="#about">About</a>
-        <a href="#projects">Projects</a>
-        <a href="#team">Team</a>
-        <a href="#resources">Resources</a>
-        <a href="#opportunities">Opportunities</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="team.html">Team</a>
+        <a href="resources.html">Resources</a>
+        <a href="opportunities.html">Opportunities</a>
       </nav>
     </div>
   </header>
@@ -26,80 +26,38 @@
       <div class="container hero-inner">
         <div>
           <p class="eyebrow">Computational bioimage analysis</p>
-          <h1 id="hero-title">Turning biological images into scientific insight.</h1>
-          <p class="hero-copy">We develop and apply computational tools to help researchers extract meaningful information from biological images.</p>
-          <a class="button" href="#projects">Explore our work <span aria-hidden="true">→</span></a>
+          <h1 id="hero-title">Where imaging meets insights: helping St Jude researchers get more out of their images</h1>
+          <p class="hero-copy">From large scale fluorescence tissue images down to single molecule cryo-eletron tomographs, we develop and apply computational tools to help researchers extract meaningful information from biological images.</p>
+          <a class="button" href="projects.html">Explore our work <span aria-hidden="true">→</span></a>
         </div>
-        <div class="hero-art" aria-hidden="true">
-          <svg viewBox="0 0 420 300" xmlns="http://www.w3.org/2000/svg">
-            <defs>
-              <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#9eb8c7" stroke-opacity=".15"/></pattern>
-            </defs>
-            <rect width="420" height="300" rx="18" fill="#102f42"/>
-            <rect width="420" height="300" rx="18" fill="url(#grid)"/>
-            <g fill="#2c8290" fill-opacity=".19" stroke="#82d8cf" stroke-width="2">
-              <path d="M45 58C64 25 123 24 148 53S161 118 129 139 58 131 43 104 32 79 45 58Z"/>
-              <path d="M176 39C205 19 250 32 268 65S260 123 230 137 175 127 165 95 158 58 176 39Z"/>
-              <path d="M302 52C333 24 381 46 391 82S375 142 344 144 294 127 287 97 288 66 302 52Z"/>
-              <path d="M35 185C54 153 98 150 127 175S151 235 121 257 55 257 37 230 22 205 35 185Z"/>
-              <path d="M166 175C192 147 243 149 264 179S280 238 248 258 180 259 163 230 150 196 166 175Z"/>
-              <path d="M307 179C332 152 376 157 391 192S380 248 352 263 296 249 289 215 294 192 307 179Z"/>
-            </g>
-            <g fill="#a8e6dd" fill-opacity=".7">
-              <ellipse cx="97" cy="84" rx="20" ry="27" transform="rotate(-25 97 84)"/>
-              <ellipse cx="218" cy="86" rx="22" ry="17" transform="rotate(30 218 86)"/>
-              <ellipse cx="343" cy="97" rx="17" ry="25" transform="rotate(20 343 97)"/>
-              <ellipse cx="88" cy="210" rx="21" ry="16" transform="rotate(-25 88 210)"/>
-              <ellipse cx="219" cy="210" rx="23" ry="25"/>
-              <ellipse cx="344" cy="213" rx="21" ry="15" transform="rotate(40 344 213)"/>
-            </g>
-            <g fill="none" stroke="#f8c67f" stroke-width="1.5" stroke-dasharray="5 4"><rect x="76" y="53" width="43" height="59" rx="5"/><rect x="191" y="64" width="54" height="43" rx="5"/><rect x="191" y="181" width="55" height="58" rx="5"/></g>
-            <path d="M335 282h53" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
-          </svg>
-          <span class="art-label">Illustrative graphic · not experimental data</span>
+        <div class="hero-art">
+          <div class="ba-slider" id="ba-slider" style="--pos:50%">
+            <img class="ba-img" src="images/heart_after_rorpo.png" alt="Mouse heart nerve network after RORPO filtering" width="1096" height="1505">
+            <img class="ba-img ba-before" src="images/heart_before.png" alt="Mouse heart nerve network before processing" width="1096" height="1505">
+            <span class="ba-tag ba-tag-l">Before</span><span class="ba-tag ba-tag-r">After (RORPO)</span>
+            <div class="ba-handle" aria-hidden="true"><span></span></div>
+            <input class="ba-range" type="range" min="0" max="100" value="50" aria-label="Before and after comparison slider">
+          </div>
+          <span class="art-label">Mouse heart, before and after RORPO vessel/nerve enhancement · drag to compare</span>
         </div>
       </div>
     </section>
-    <section class="section container" id="about">
-      <p class="eyebrow">About us</p>
-      <h2>At the intersection of biology and computation</h2>
-      <p class="intro">Our work brings together microscopy, image processing, machine learning, and scientific software to support quantitative biological research. This is sample copy for the website prototype.</p>
-    </section>
-    <section class="section tinted" id="projects">
-      <div class="container">
-        <p class="eyebrow">Research &amp; development</p>
-        <h2>Explore our work</h2>
-        <p class="section-copy">Example areas of focus. Replace these cards with approved project descriptions.</p>
-        <div class="cards">
-          <article class="card"><span class="tag">Machine learning</span><h3>Image segmentation</h3><p>Developing approaches to identify and quantify cells, organelles, and other biological structures.</p></article>
-          <article class="card"><span class="tag">Microscopy</span><h3>Image restoration</h3><p>Exploring computational methods for denoising, reconstruction, and improving image quality.</p></article>
-          <article class="card"><span class="tag">Scientific software</span><h3>Tools &amp; workflows</h3><p>Building reproducible analysis pipelines, software tools, and resources for researchers.</p></article>
-        </div>
-      </div>
-    </section>
-    <section class="section container" id="team">
-      <p class="eyebrow">People</p><h2>Meet the team</h2>
-      <p class="section-copy">A place to introduce our researchers, developers, and fellows.</p>
+    <section class="section container" id="explore">
+      <p class="eyebrow">Explore</p>
+      <h2>Find your way around</h2>
       <div class="cards">
-        <article class="card person"><div class="avatar" aria-hidden="true">01</div><h3>Team member name</h3><p>Group leadership</p></article>
-        <article class="card person"><div class="avatar" aria-hidden="true">02</div><h3>Team member name</h3><p>Image analysis / research</p></article>
-        <article class="card person"><div class="avatar" aria-hidden="true">03</div><h3>Team member name</h3><p>Software development / research</p></article>
+        <a class="card link-card" href="about.html"><span class="tag">About us</span><h3>Biology meets computation</h3><p>Microscopy, image processing, machine learning, and scientific software.</p><span class="go">Learn more →</span></a>
+        <a class="card link-card" href="projects.html"><span class="tag">Research &amp; development</span><h3>Our work</h3><p>Segmentation, restoration, and reproducible analysis tools.</p><span class="go">See projects →</span></a>
+        <a class="card link-card" href="team.html"><span class="tag">People</span><h3>Meet the team</h3><p>Researchers, developers, and fellows.</p><span class="go">Meet the team →</span></a>
+        <a class="card link-card" href="resources.html"><span class="tag">Open science</span><h3>Software &amp; resources</h3><p>Repositories, tutorials, and publications.</p><span class="go">Browse resources →</span></a>
+        <a class="card link-card" href="opportunities.html"><span class="tag">Work with us</span><h3>Opportunities</h3><p>Internships, fellowships, and careers.</p><span class="go">View opportunities →</span></a>
       </div>
-    </section>
-    <section class="section tinted" id="resources">
-      <div class="container">
-        <p class="eyebrow">Open science</p><h2>Software &amp; resources</h2>
-        <div class="cards">
-          <article class="card"><h3>Software</h3><p>Link to public GitHub repositories and available tools.</p></article>
-          <article class="card"><h3>Tutorials</h3><p>Share documentation, example notebooks, and analysis protocols.</p></article>
-          <article class="card"><h3>Publications</h3><p>List approved publications and associated public resources.</p></article>
-        </div>
-      </div>
-    </section>
-    <section class="section container" id="opportunities">
-      <div class="opportunity"><div><p class="eyebrow">Work with us</p><h2>Opportunities</h2><p>Use this section for approved internship, fellowship, and career announcements.</p></div><a class="button secondary" href="#team">Meet our team <span aria-hidden="true">→</span></a></div>
     </section>
   </main>
   <footer><div class="container footer-inner"><div><strong>CBI | Bioimage Analysis</strong><p>Website prototype · content and branding pending review.</p></div><a href="#main">Back to top ↑</a></div></footer>
+<script>
+(function(){var s=document.getElementById('ba-slider'),r=s.querySelector('.ba-range');
+function u(){s.style.setProperty('--pos',r.value+'%');}r.addEventListener('input',u);u();})();
+</script>
 </body>
 </html>
