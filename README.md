@@ -1,6 +1,6 @@
 # CBI website starter
 
-A small, static website prototype using HTML and CSS. No dependencies, build step, or external services are required. The site has seven pages (`index.html`, `about.html`, `projects.html`, `team.html`, `resources.html`, `benchmarking.html`, `opportunities.html`) that share one `style.css`. The header and footer are repeated in each file, so update them in all seven when you change navigation. The benchmarking page also uses `benchmark.css`, `benchmark.js`, `benchmark-data.js` (image paths and model descriptions) and the images in `images/benchmarking/`.
+A small, static website prototype using HTML and CSS. No dependencies, build step, or external services are required. The site has six pages (`index.html`, `projects.html`, `team.html`, `resources.html`, `benchmarking.html`, `jobs.html`) that share one `style.css`. The header and footer are repeated in each file, so update them in all six when you change navigation. The benchmarking page also uses `benchmark.css`, `benchmark.js`, `benchmark-data.js` (image paths and model descriptions) and the images in `images/benchmarking/`.
 
 ## Preview locally
 

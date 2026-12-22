@@ -12,14 +12,14 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="index.html" aria-label="CBI home"><span class="brand-mark">CBI</span><span class="brand-name">Bioimage Analysis</span></a>
-      <nav aria-label="Main navigation">
-        <a href="about.html">About</a>
-        <a href="projects.html">Projects</a>
-        <a href="team.html">Team</a>
-        <a href="resources.html">Resources</a>
-        <a href="benchmarking.html">Benchmarking</a>
-        <a href="opportunities.html">Opportunities</a>
+      <nav id="site-nav" aria-label="Main navigation">
+        <a href="projects.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l10 5-10 5L2 7z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>Projects</a>
+        <a href="team.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>Team</a>
+        <a href="resources.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z"/><path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z"/></svg>Software and Publications</a>
+        <a href="benchmarking.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 20V10M12 20V4M6 20v-6"/></svg>Benchmarking</a>
+        <a href="jobs.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg>Job Openings</a>
       </nav>
+      <div class="more" id="more"><button type="button" aria-haspopup="true" aria-expanded="false" aria-controls="moreMenu"><span class="more-label">More</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="more-menu" id="moreMenu"></div></div>
     </div>
   </header>
   <main id="main">
@@ -27,7 +27,7 @@
       <div class="container hero-inner">
         <div>
           <p class="eyebrow">Computational bioimage analysis</p>
-          <h1 id="hero-title">Where imaging meets insights: helping St Jude researchers get more out of their images</h1>
+          <h1 id="hero-title"><span class="title-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span>Where imaging meets insights: helping St Jude researchers get more out of their images</h1>
           <p class="hero-copy">From large scale fluorescence tissue images down to single molecule cryo-eletron tomographs, we develop and apply computational tools to help researchers extract meaningful information from biological images.</p>
           <a class="button" href="projects.html">Explore our work <span aria-hidden="true">→</span></a>
         </div>
@@ -43,15 +43,19 @@
         </div>
       </div>
     </section>
+    <section class="section container" id="about" aria-labelledby="about-title">
+      <p class="eyebrow">About us</p>
+      <h2 id="about-title">At the intersection of biology and computation</h2>
+      <p class="lead">Our work brings together microscopy, image processing, machine learning, and scientific software to support quantitative biological research.</p>
+    </section>
     <section class="section container" id="explore">
       <p class="eyebrow">Explore</p>
       <h2>Find your way around</h2>
       <div class="cards">
-        <a class="card link-card" href="about.html"><span class="tag">About us</span><h3>Biology meets computation</h3><p>Microscopy, image processing, machine learning, and scientific software.</p><span class="go">Learn more →</span></a>
         <a class="card link-card" href="projects.html"><span class="tag">Research &amp; development</span><h3>Our work</h3><p>Segmentation, restoration, and reproducible analysis tools.</p><span class="go">See projects →</span></a>
         <a class="card link-card" href="team.html"><span class="tag">People</span><h3>Meet the team</h3><p>Researchers, developers, and fellows.</p><span class="go">Meet the team →</span></a>
-        <a class="card link-card" href="resources.html"><span class="tag">Open science</span><h3>Software &amp; resources</h3><p>Repositories, tutorials, and publications.</p><span class="go">Browse resources →</span></a>
-        <a class="card link-card" href="opportunities.html"><span class="tag">Work with us</span><h3>Opportunities</h3><p>Internships, fellowships, and careers.</p><span class="go">View opportunities →</span></a>
+        <a class="card link-card" href="resources.html"><span class="tag">Open science</span><h3>Software and Publications</h3><p>Open-source repositories and publications.</p><span class="go">Browse software and publications →</span></a>
+        <a class="card link-card" href="jobs.html"><span class="tag">Work with us</span><h3>Job Openings</h3><p>Internships, fellowships, and careers.</p><span class="go">View job openings →</span></a>
       </div>
     </section>
   </main>
@@ -60,5 +64,6 @@
 (function(){var s=document.getElementById('ba-slider'),r=s.querySelector('.ba-range');
 function u(){s.style.setProperty('--pos',r.value+'%');}r.addEventListener('input',u);u();})();
 </script>
+  <script src="nav.js"></script>
 </body>
 </html>

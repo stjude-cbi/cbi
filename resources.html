@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="A demonstration website for a computational bioimage analysis group.">
-  <title>Resources | CBI Bioimage Analysis</title>
+  <title>Software and Publications | CBI Bioimage Analysis</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -12,21 +12,21 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="index.html" aria-label="CBI home"><span class="brand-mark">CBI</span><span class="brand-name">Bioimage Analysis</span></a>
-      <nav aria-label="Main navigation">
-        <a href="about.html">About</a>
-        <a href="projects.html">Projects</a>
-        <a href="team.html">Team</a>
-        <a href="resources.html" aria-current="page">Resources</a>
-        <a href="benchmarking.html">Benchmarking</a>
-        <a href="opportunities.html">Opportunities</a>
+      <nav id="site-nav" aria-label="Main navigation">
+        <a href="projects.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l10 5-10 5L2 7z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>Projects</a>
+        <a href="team.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>Team</a>
+        <a href="resources.html" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z"/><path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z"/></svg>Software and Publications</a>
+        <a href="benchmarking.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 20V10M12 20V4M6 20v-6"/></svg>Benchmarking</a>
+        <a href="jobs.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg>Job Openings</a>
       </nav>
+      <div class="more" id="more"><button type="button" aria-haspopup="true" aria-expanded="false" aria-controls="moreMenu"><span class="more-label">More</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="more-menu" id="moreMenu"></div></div>
     </div>
   </header>
   <main id="main">
     <section class="page-head" aria-labelledby="page-title">
       <div class="container">
         <p class="eyebrow">Open science</p>
-        <h1 id="page-title">Software &amp; resources</h1>
+        <h1 id="page-title"><span class="title-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z"/><path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z"/></svg></span><span>Software and Publications</span></h1>
       </div>
     </section>
     <section class="section container">
@@ -60,5 +60,6 @@
     </section>
   </main>
   <footer><div class="container footer-inner"><div><strong>CBI | Bioimage Analysis</strong><p>Website prototype · content and branding pending review.</p></div><a href="#main">Back to top ↑</a></div></footer>
+  <script src="nav.js"></script>
 </body>
 </html>

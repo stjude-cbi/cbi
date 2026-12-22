@@ -167,3 +167,35 @@ nav a[aria-current="page"]::after { opacity: 1; }
 .person .social { margin: 8px 0 0; font-size: 14px; font-weight: 600; }
 .link-card .pub-authors { font-size: .9rem; color: var(--muted); }
 .pub-fig { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: contain; background: #fff; border: 1px solid var(--border); border-radius: 8px; margin-bottom: 16px; padding: 6px; }
+
+/* ---------- Overflow nav with "More" drop-down, and icons ---------- */
+.header-inner { flex-wrap: nowrap; flex-direction: row; align-items: center; justify-content: flex-start; gap: 12px; }
+.brand { flex: none; white-space: nowrap; }
+nav#site-nav { flex: 0 1 auto; flex-wrap: nowrap; min-width: 0; overflow: hidden; margin-left: auto; align-self: stretch; }
+nav#site-nav a { gap: 8px; white-space: nowrap; min-height: 0; padding: 0 14px; }
+nav#site-nav a.hid { display: none; }
+nav#site-nav a svg { width: 16px; height: 16px; flex: none; }
+.more { position: relative; display: none; flex: none; align-self: stretch; }
+.more.on { display: flex; }
+.more > button { display: flex; align-items: center; gap: 6px; padding: 0 14px; background: none; border: 0; color: var(--muted); font: inherit; font-size: 14px; font-weight: 550; cursor: pointer; position: relative; white-space: nowrap; }
+.more > button:hover, .more.open > button, .more.act > button { color: var(--ink); }
+.more > button:focus-visible { outline: 2px solid var(--accent); outline-offset: -4px; border-radius: 6px; }
+.more > button svg { width: 15px; height: 15px; transition: transform .15s; }
+.more.open > button svg { transform: rotate(180deg); }
+.more.act > button::after { content: ""; position: absolute; left: 10px; right: 10px; bottom: -1px; height: 2px; border-radius: 2px; background: linear-gradient(90deg, var(--accent), #5aa9ff); box-shadow: 0 0 14px var(--accent); }
+.more-menu { display: none; position: absolute; top: calc(100% + 1px); right: 0; min-width: 210px; padding: 6px; background: var(--light); border: 1px solid var(--border); border-radius: 10px; box-shadow: 0 12px 32px rgba(0,0,0,.5); }
+.more.open .more-menu { display: block; }
+.more-menu a { display: flex; align-items: center; gap: 10px; padding: 9px 12px; border-radius: 7px; color: var(--muted); font-weight: 550; font-size: 14px; white-space: nowrap; text-decoration: none; }
+.more-menu a:hover { background: rgba(255,255,255,.06); color: var(--ink); }
+.more-menu a[aria-current="page"] { color: var(--ink); background: rgba(89,216,244,.12); }
+.more-menu svg { width: 17px; height: 17px; opacity: .85; flex: none; }
+@media (max-width: 540px) { .brand-name { display: none; } }
+
+/* Page-title icon tile */
+.title-icon { flex: none; width: 46px; height: 46px; border-radius: 12px; display: inline-grid; place-items: center; background: rgba(89,216,244,.12); border: 1px solid rgba(89,216,244,.3); color: var(--accent); letter-spacing: 0; }
+.title-icon svg { width: 24px; height: 24px; }
+.page-head h1 { display: flex; align-items: center; gap: 16px; }
+.hero h1 .title-icon { display: grid; margin: 0 auto 20px; width: 54px; height: 54px; }
+.hero h1 .title-icon svg { width: 28px; height: 28px; }
+.bench-wrap h1 { display: flex; align-items: center; gap: 16px; }
+@media (max-width: 540px) { .page-head h1, .bench-wrap h1 { gap: 12px; } .title-icon { width: 40px; height: 40px; } .title-icon svg { width: 21px; height: 21px; } }
